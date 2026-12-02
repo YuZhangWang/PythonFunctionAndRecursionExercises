@@ -30,7 +30,7 @@
 | 原始目录 | `Python/19FunctionAndRecursionExercises` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonFunctionAndRecursionExercises`](https://github.com/YuZhangWang/PythonFunctionAndRecursionExercises) |
-| 配套博客 | [Function And Recursion Exercises](https://yuzhang.wang/project-python-function-and-recursion-exercises/) |
+| 配套博客 | [Function And Recursion Exercises](https://yuzhang.wang/297-python-function-and-recursion-exercises/) |
 
 ## 目录结构
 
@@ -128,7 +128,7 @@ print(Dateformat.strftime("%Y,%m,%d %a"))
 
 ## 相关文章
 
-- 博客文章：[Function And Recursion Exercises](https://yuzhang.wang/project-python-function-and-recursion-exercises/)
+- 博客文章：[Function And Recursion Exercises](https://yuzhang.wang/297-python-function-and-recursion-exercises/)
 - GitHub 仓库：[PythonFunctionAndRecursionExercises](https://github.com/YuZhangWang/PythonFunctionAndRecursionExercises)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
